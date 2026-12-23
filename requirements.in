@@ -1,0 +1,8 @@
+# The packages, for an Apple computer with Python 3.12. The top of requirements.txt shows the uv command that makes it
+# from this file. Set MACOSX_DEPLOYMENT_TARGET=15.0 first.
+ultralytics==8.4.254                # AGPL-3.0
+torch==2.16.0                       # BSD-3-Clause
+torchvision==0.29.2                 # BSD-3-Clause
+opencv-python-headless==5.1.0.95    # Apache-2.0
+numpy==2.5.5                        # BSD-3-Clause
+pillow==13.0.0                      # MIT-CMU

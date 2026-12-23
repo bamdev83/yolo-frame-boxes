@@ -1,0 +1,16 @@
+{
+ "format": "model_fingerprints",
+ "version": 1,
+ "models": {
+  "yolo26m": {
+   "file": "yolo26m.pt",
+   "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m.pt",
+   "sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7"
+  },
+  "yolo26l": {
+   "file": "yolo26l.pt",
+   "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l.pt",
+   "sha256": "9fe3c544f2b19bebad7ea41e76d7ad3d88b7c2f10d11d24430c5311f6b32db26"
+  }
+ }
+}

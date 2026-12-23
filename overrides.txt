@@ -1,0 +1,5 @@
+# Two packages YOLO asks for that aren't wanted here. "never" is no real system, so neither is ever chosen.
+#   opencv-python: replaced by the headless build in requirements.in. No window is ever opened.
+#   ultralytics-platform: talks to an online service.
+opencv-python ; sys_platform == "never"
+ultralytics-platform ; sys_platform == "never"

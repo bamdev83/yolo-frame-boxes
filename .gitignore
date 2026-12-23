@@ -1,0 +1,10 @@
+.venv/
+.yolo-config/
+models/
+__pycache__/
+*.pt
+*.mov
+*.mp4
+*.jpg
+*.jpeg
+*.png
